@@ -1,0 +1,63 @@
+﻿@model RegisterVm
+
+<div class="container mt-5">
+
+    <h1 class="text-center">Register</h1>
+    <div class="register-area">
+        <div class="text-danger d-flex justify-content-center" asp-validation-summary="All"></div>
+        <form id="register-form" asp-controller="Account" asp-action="Register" method="post">
+            <label>
+                <p class="label-txt">ENTER YOUR EMAIL</p>
+                <input asp-for="@Model.Email" class="input">
+                <div class="line-box">
+                    <div class="line"></div>
+                </div>
+                <span class="text-danger" asp-validation-for="@Model.Email" style="text-align:left !important; display:block"></span>
+            </label>
+            <label>
+                <p class="label-txt">ENTER YOUR USERNAME</p>
+                <input asp-for="@Model.UserName" class="input" @* autocomplete="off" *@>
+                <div class="line-box">
+                    <div class="line"></div>
+                </div>
+                <span class="text-danger" asp-validation-for="@Model.UserName" style="text-align:left !important; display:block"></span>
+            </label>
+            <label>
+                <p class="label-txt">ENTER YOUR FULLNAME</p>
+                <input asp-for="@Model.FullName" class="input">
+                <div class="line-box">
+                    <div class="line"></div>
+                </div>
+                <span class="text-danger" asp-validation-for="@Model.FullName" style="text-align:left !important; display:block"></span>
+            </label>
+            <label>
+                <p class="label-txt">ENTER YOUR PASSWORD</p>
+                <div class="d-flex">
+                    <input asp-for="@Model.Password" class="input register-password-input">
+                    <i class="fa-solid fa-eye register-password-eye"></i>
+                  @*   <i class="fa-solid fa-eye-slash d-done register-half-bg-password"></i> *@
+                </div>                 
+                <div class="line-box">
+                    <div class="line"></div>
+                </div>
+                <span class="text-danger" asp-validation-for="@Model.Password" style="text-align:left !important; display:block"></span>
+            </label>
+
+            <label>   
+                <p class="label-txt">ENTER YOUR Confirm Password</p>
+                <div class="d-flex">
+                <input asp-for="@Model.ConfirmPassword" class="input register-password-input" ">
+                <i class="fa-solid fa-eye register-password-eye"></i>
+                </div>
+                <div class="line-box">
+                    <div class="line"></div> 
+                </div>
+                <span class="text-danger" asp-validation-for="@Model.ConfirmPassword" style="text-align:left !important; display:block"></span>
+            </label>
+
+            <a class="nav-link" asp-controller="Account" asp-action="Login">Login</a>
+            <button type="submit">Registr</button>
+        </form>
+    </div>
+</div>
+

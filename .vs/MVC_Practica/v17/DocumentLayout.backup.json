@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Elshadgm\\Desktop\\mvc12\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{31E92498-F7B5-433C-B1C5-0BF950311FE3}|MVC_Practica\\MVC_Practica.csproj|c:\\users\\elshadgm\\desktop\\mvc12\\mvc_practica\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31E92498-F7B5-433C-B1C5-0BF950311FE3}|MVC_Practica\\MVC_Practica.csproj|solutionrelative:mvc_practica\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31E92498-F7B5-433C-B1C5-0BF950311FE3}|MVC_Practica\\MVC_Practica.csproj|c:\\users\\elshadgm\\desktop\\mvc12\\mvc_practica\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31E92498-F7B5-433C-B1C5-0BF950311FE3}|MVC_Practica\\MVC_Practica.csproj|solutionrelative:mvc_practica\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31E92498-F7B5-433C-B1C5-0BF950311FE3}|MVC_Practica\\MVC_Practica.csproj|c:\\users\\elshadgm\\desktop\\mvc12\\mvc_practica\\views\\account\\verifyemail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{31E92498-F7B5-433C-B1C5-0BF950311FE3}|MVC_Practica\\MVC_Practica.csproj|solutionrelative:mvc_practica\\views\\account\\verifyemail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Elshadgm\\Desktop\\mvc12\\MVC_Practica\\Program.cs",
+              "RelativeDocumentMoniker": "MVC_Practica\\Program.cs",
+              "ToolTip": "C:\\Users\\Elshadgm\\Desktop\\mvc12\\MVC_Practica\\Program.cs",
+              "RelativeToolTip": "MVC_Practica\\Program.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAACYAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T15:07:58.71Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\Elshadgm\\Desktop\\mvc12\\MVC_Practica\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "MVC_Practica\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\Elshadgm\\Desktop\\mvc12\\MVC_Practica\\Controllers\\AccountController.cs*",
+              "RelativeToolTip": "MVC_Practica\\Controllers\\AccountController.cs*",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAwwFUAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T14:57:57.036Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "VerifyEmail.cshtml",
+              "DocumentMoniker": "C:\\Users\\Elshadgm\\Desktop\\mvc12\\MVC_Practica\\Views\\Account\\VerifyEmail.cshtml",
+              "RelativeDocumentMoniker": "MVC_Practica\\Views\\Account\\VerifyEmail.cshtml",
+              "ToolTip": "C:\\Users\\Elshadgm\\Desktop\\mvc12\\MVC_Practica\\Views\\Account\\VerifyEmail.cshtml",
+              "RelativeToolTip": "MVC_Practica\\Views\\Account\\VerifyEmail.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-20T14:57:06.037Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

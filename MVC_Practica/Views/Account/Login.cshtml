@@ -1,0 +1,32 @@
+﻿@model LoginVm
+
+<div class="container mt-5">
+
+    <h1 class="text-center">Login</h1>
+    <div class="register-area">
+        <div class="text-danger d-flex justify-content-center" asp-validation-summary="All"></div>
+        <form id="register-form" asp-controller="Account" asp-action="Login" method="post">
+            <label>
+                <p class="label-txt">ENTER YOUR EMAIL OR USERNAME</p>
+                <input asp-for="@Model.UsernameOrEmail" class="input">
+                <div class="line-box">
+                    <div class="line"></div>
+                </div>
+                <span class="text-danger" asp-validation-for="@Model.UsernameOrEmail" style="text-align:left !important; display:block"></span>
+            </label>           
+            <label>
+                <p class="label-txt">ENTER YOUR PASSWORD</p>
+                <div class="d-flex align-items-center">
+                    <input asp-for="@Model.Password" class="input register-password-input">
+                    <i class="fa-solid fa-eye register-password-eye"></i>                  
+                </div>
+                <div class="line-box">
+                    <div class="line"></div>
+                </div>
+                <span class="text-danger" asp-validation-for="@Model.Password" style="text-align:left !important; display:block"></span>
+            </label>   
+            <a class="nav-link" asp-controller="Account" asp-action="Register">Register</a>
+            <button type="submit">Login</button>
+        </form>
+    </div>
+</div>
